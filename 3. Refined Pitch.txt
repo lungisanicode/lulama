@@ -1,0 +1,99 @@
+Lulama Financial Ecosystem Map
+ 
+                       ┌──────────────┐
+                        │ Corporate    │
+                        │ Finance      │
+                        │ Advisory     │
+                        └─────┬────────┘
+                              │
+        ┌─────────────────────┼─────────────────────┐
+        │                     │                     │
+┌───────▼───────┐     ┌───────▼───────┐     ┌───────▼───────┐
+│ Venture       │     │ Real Estate    │     │ Investment    │
+│ Capital       │     │ Investment     │     │ Management    │
+│ (Lulama VC)   │     │ (Lulama RE)   │     │ (Company $)   │
+└───────┬───────┘     └───────┬───────┘     └───────┬───────┘
+        │                     │                     │
+        ▼                     ▼                     ▼
+ ┌─────────────┐        ┌─────────────┐       ┌─────────────┐
+ │ Business    │        │ Home Loans  │       │ Securities  │
+ │ Loans       │        │ (Mortgages) │       │ Trading &   │
+ │ (Lulama)    │        │ (Lulama)   │       │ Investments │
+ └─────┬───────┘        └─────┬───────┘       └─────┬───────┘
+       │                      │                     │
+       ▼                      ▼                     ▼
+ ┌─────────────┐        ┌─────────────┐       ┌─────────────┐
+ │ Car Loans   │        │ Insurance   │       │ Credit      │
+ │ (Lulama)    │        │ (Lulama)   │       │ Scoring     │
+ └─────┬───────┘        └─────────────┘       └─────┬───────┘
+       │                                           │
+       ▼                                           ▼
+ ┌─────────────┐                             ┌─────────────┐
+ │ Credit      │                             │ Credit      │
+ │ Cards      ─┐                             │ Risk       │
+ │ (Lulama)   │                             │ Management │
+ └─────────────┘                             └─────┬───────┘
+                                              │
+                                              ▼
+                                         ┌─────────────┐
+                                         │ Digital     │
+                                         │ Wallet /    │
+                                         │ Payments &  │
+                                         │ Remittances │
+                                         │ (Wire)      │
+                                         └─────┬───────┘
+                                               │
+                               ┌───────────────┴───────────────┐
+                               │ Merchant Payments / POS       │
+                               │ Payroll Services (SMEs)       │
+                               │ (Lulama Hure)               │
+                               └─────────┬────────────────────┘
+                                         │
+                          ┌──────────────┴──────────────┐
+                          │ Savings Society / Community │
+                          │ (Society)                  │
+                          └────────────────────────────┘
+
+                               ┌────────────────────────┐
+                               │ Business News & Info   │
+                               │ (Margins)             │
+                               └────────────────────────┘
+
+
+
+
+Brand Roles & Synergies
+
+Wire (Digital Wallet & Payments)
+
+Connects to loans, credit cards, payroll, remittances, and merchant payments.
+
+Acts as your central payment hub.
+
+Society (Savings Society / Community)
+
+Collects savings from communities or SMEs (without requiring full banking license).
+
+Provides funds for lending or investment purposes.
+
+Margins (Business News & Information)
+
+Supports corporate finance advisory and venture capital.
+
+Educates your customers and builds brand authority.
+
+Lulama (Loans, Insurance, Cards, Real Estate, Investments, VC)
+
+Core financial products.
+
+Cross-sells through Wire and Society.
+
+💡 Big Picture:
+
+Wire + Society → payment & capital flow layer.
+
+Lulama → lending, insurance, and investment layer.
+
+Margins → intelligence & branding layer that supports deal flow and thought leadership.
+
+

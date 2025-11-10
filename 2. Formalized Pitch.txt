@@ -1,0 +1,82 @@
+                        ┌──────────────┐
+                        │ Corporate    │
+                        │ Finance      │
+                        │ Advisory     │
+                        └─────┬────────┘
+                              │
+        ┌─────────────────────┼─────────────────────┐
+        │                     │                     │
+┌───────▼───────┐     ┌───────▼───────┐     ┌───────▼───────┐
+│ Venture       │     │ Real Estate    │     │ Investment    │
+│ Capital       │     │ Investment     │     │ Management    │
+└───────┬───────┘     └───────┬───────┘     └───────┬───────┘
+        │                     │                     │
+        │                     │                     │
+        ▼                     ▼                     ▼
+ ┌─────────────┐        ┌─────────────┐       ┌─────────────┐
+ │ Business    │        │ Home Loans  │       │ Securities  │
+ │ Loans       │        │ (Mortgages) │       │ Trading &   │
+ └─────┬───────┘        └─────┬───────┘       │ Investments │
+       │                      │               └─────┬───────┘
+       │                      │                     │
+       ▼                      ▼                     ▼
+ ┌─────────────┐        ┌─────────────┐       ┌─────────────┐
+ │ Car Loans   │        │ Insurance   │       │ Credit      │
+ │ & Equipment │        │ (Life, Auto,│       │ Scoring     │
+ │ Financing   │        │ Property)   │       └─────┬───────┘
+ └─────┬───────┘        └─────────────┘             │
+       │                                           │
+       ▼                                           ▼
+ ┌─────────────┐                             ┌─────────────┐
+ │ Credit      │                             │ Credit      │
+ │ Cards      ─┐                             │ Risk       │
+ └─────────────┘                             │ Management │
+                                              └─────┬───────┘
+                                                    │
+                                                    ▼
+                                         ┌─────────────┐
+                                         │ Digital     │
+                                         │ Wallet /    │
+                                         │ Payments &  │
+                                         │ Remittances │
+                                         └─────┬───────┘
+                                               │
+                               ┌───────────────┴───────────────┐
+                               │ Merchant Payments / POS       │
+                               │ Payroll Services (SMEs)       │
+                               └───────────────────────────────┘
+
+
+Synergy Highlights
+
+Loans → Credit Cards / Credit Scoring
+
+Use your credit scoring engine to underwrite loans and credit cards efficiently.
+
+Investments → Business / Home Loans
+
+Company investments generate capital to fund lending operations.
+
+Insurance → Loans
+
+Offer loan protection insurance to reduce risk of default.
+
+Digital Wallet & Merchant Payments
+
+Collect payments from loans, credit cards, and remittances.
+
+Cross-sell other products like insurance or investments via the wallet.
+
+Corporate Finance Advisory → Venture Capital & Real Estate
+
+Advisory services feed deal flow into VC and property investment opportunities.
+
+Payroll Services → SME Lending
+
+SMEs using your payroll platform become targets for business loans.
+
+Credit Scoring → Risk Management
+
+Internal scoring improves underwriting accuracy for all lending products.
+
+

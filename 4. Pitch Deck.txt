@@ -1,0 +1,16 @@
+Lulama Group
+│
+├─ Lulama
+│   ├─ Lulama Insurance
+│   ├─ Lulama Loans
+│   │   ├─ Business Loans
+│   │   ├─ Home Loans / Mortgages
+│   │   ├─ Car Loans
+│   │   └─ Credit Cards (Lulama)
+│   ├─ Securities Trading & Investments (Lulama Securities)
+│   └─ Credit Risk Management (Lulama Risk & Credit Scoring)
+│
+├─ Wire (Digital Wallet & Payments)
+├─ Society (Savings Society / Community)
+├─ Hure (Merchant Payments / POS & Payroll Services)
+└─ Margins (Business News & Information)
